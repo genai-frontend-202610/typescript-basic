@@ -1,9 +1,9 @@
 let scores:number[]=[90,85,88]
 
-let fruits:Array<string>=["apple","banana","cherry"]
+
 
 console.log(scores[1])
-console.log(fruits.length)
+// console.log(fruits.length)
 
 
 function calculateAverage(scores:number[]):number{
@@ -17,3 +17,26 @@ let marks:number[]=[75,90,85]
 
 
 console.log(`평균 : ${calculateAverage(marks)}`)
+
+
+let fruits:string[]=["apple","banana","cherry","blueberry"]
+
+
+const filterFruits=(fruits:string[]):string[]=>{
+    return fruits.filter(fruit=>fruit.startsWith('b'))
+}
+
+console.log(`B로 시작하는 과일: ${filterFruits(fruits)}`)
+
+
+let mixed:any[]=[42,"hello",true]
+
+const printTypes=(arr:any[]):void=>{
+
+    arr.forEach((item, index)=>{
+
+        console.log(`Index : ${index} :${item} (type :${typeof item})`)
+    })
+}
+
+printTypes(mixed)
